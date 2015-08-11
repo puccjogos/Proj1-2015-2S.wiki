@@ -18,5 +18,5 @@ Pesquisar e preparar um perfil curto de uma empresa brasileira e uma estrangeira
 - [Future Trends and Outlook - IGDA [EN]](http://c.ymcdn.com/sites/www.igda.org/resource/collection/9215B88F-2AA3-4471-B44D-B5D58FF25DC7/IGDA_DSS_2014-Industry_Trend.pdf)
 - [1º Censo da indústria brasileira de jogos digitais - BNDES [PT]](http://www.abragames.org/files/downloads/829630556e3acdd35ff.pdf)
 - [Mapeamento da indústria brasileira de jogos digitais - BNDES [PT]](http://www.abragames.org/files/downloads/405760556e3a7908a81.pdf)
-- [Ranking Newzoo 2015 [[EN]](http://www.newzoo.com/free/rankings/top-100-countries-by-game-revenues/)
+- [Ranking Newzoo 2015 [EN]](http://www.newzoo.com/free/rankings/top-100-countries-by-game-revenues/)
 - [Ranking de países europeus, por percepção de devs [EN]](http://www.gamasutra.com/view/news/196300/GDC_Europe_survey_reveals_ratings_woes_top_game_countries.php)
