@@ -1,4 +1,4 @@
-Aqui você encontra os conteúdos teóricos e referências da disciplina de **Projeto Integrado 1**.
+Aqui você encontra os conteúdos teóricos e referências da disciplina de *Projeto Integrado 1*.
 
 ## Aulas
 
@@ -8,4 +8,4 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de **Pr
 
 ## Atividades
 
-- Prazo: 10/08 - [[Jogos que me marcaram]]
+####10/08 - [[Jogos que me marcaram]]
