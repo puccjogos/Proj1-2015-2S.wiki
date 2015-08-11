@@ -1,0 +1,28 @@
+Aqui está uma breve lista dos principais motivos que apareceram nos textos sobre "jogos que me marcaram".
+
+- Explorar personagens e mundos ficcionais
+- Interpretar personagens
+- Aproveitar a experiência visual
+- Explorar narrativas e intrigas
+- Conhecer outras culturas, lugares, épocas e mitologias
+- Conviver e tornar-se amigo de pessoas de todo mundo
+- Marcar pela originalidade da experiência e a dedicação em jogar
+- Superar desafios
+- Descobrir as regras de um mundo
+- Refinar e construir um personagem mais forte / rápido / interessante
+- Aproveitar a trilha sonora
+- Criar coisas (estratégias, por exemplo) novas dentro das possibilidades do jogo
+- Ser um dos poucos jogos que jogou
+- Perder muito em um jogo
+- Jogar com outras pessoas no mesmo jogo, na mesma máquina
+- Explorar um mundo aberto
+- Descobrir e se apropriar dos detalhes do jogo
+- Completar todas as missões
+- Estar em um mundo com regras próprias, coeso, mas diferente no real
+- Recriar novas ideias e possibilidades baseado em um jogo que gostava
+- Colecionar coisas em jogos (itens, poderes, personagens)
+- Trazem memórias familiares ou de trajetõria de vida
+- Aprender coisas (inglês, história, geografia)
+- Ser parte de uma equipe, uma comunidade
+- Dar uma possibildiaide de escapar e superar momentos difíceis
+- Superar uma progressão de desafios constantes
