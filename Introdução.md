@@ -1,1 +1,1 @@
-asd
+Atividade mais informal. Apresentação do plano de ensino e da disciplina, acolhida, conversa sobre motivos para se fazer jogos.
