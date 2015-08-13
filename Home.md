@@ -6,7 +6,7 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ####05/08 - [[Introdução]]
 
-## Atividades
+## Exercícios
 
 ### 17/08 - [[E02 Perfis de empresas]]
 
