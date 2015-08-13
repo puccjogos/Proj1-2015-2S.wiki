@@ -8,6 +8,6 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Atividades
 
-### 17/08 - [[Perfis de empresas]]
+### 17/08 - [[Atividade 02 Perfis de empresas]]
 
-####10/08 - [[Jogos que me marcaram]]
+####10/08 - [[Atividade 01 Jogos que me marcaram]]
