@@ -2,9 +2,11 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Aulas
 
-###12/08 - [[A01 Panorama da indústria]]
+### 19/08 - [[A03 Equipes e etapas de desenvolvimento]]
 
-####05/08 - [[Introdução]]
+#####12/08 - [[A01 Panorama da indústria]]
+
+#####05/08 - [[Introdução]]
 
 ## Exercícios
 
