@@ -2,11 +2,13 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Aulas
 
-### 19/08 - [[A03 Equipes e etapas de desenvolvimento]]
+### 26/08 - [[A04 Introdução a game design]]
 
-####12/08 - [[A02 Panorama da indústria]]
+#### 19/08 - [[A03 Equipes e etapas de desenvolvimento]]
 
-####05/08 - [[A01 Introdução]]
+#### 12/08 - [[A02 Panorama da indústria]]
+
+#### 05/08 - [[A01 Introdução]]
 
 ## Exercícios
 
