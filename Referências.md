@@ -11,5 +11,6 @@
 
 #### Complementares
 
+- ANTHROPY, A.; CLARK, N. **A Game Design Vocabulary: Exploring the Foundational Principles Behind Good Game Design.** 1 edition ed. Indianapolis, IN: Addison-Wesley Professional, 2014. 
 - FULLERTON, T. **Game design workshop: a playcentric approach to creating innovative games.** 2nd ed. ed. Amsterdam ;;Boston: Elsevier Morgan Kaufmann, 2008. 
 - MAYRA, F. **An Introduction to Game Studies.** London: SAGE Publications Ltd, 2008. 
