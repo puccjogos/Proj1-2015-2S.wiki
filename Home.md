@@ -2,7 +2,9 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Aulas
 
-### 26/08 - [[A04 Introdução a game design]]
+### 02/09 - [[A05 Oficina de game design: regras]]
+
+##### 26/08 - [[A04 Introdução a game design]]
 
 ##### 19/08 - [[A03 Equipes e etapas de desenvolvimento]]
 
