@@ -14,7 +14,9 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Exercícios
 
-### 01/09 - [[E03 - Verbos e objetos]]
+### 08/09 - [[E04 - Idéia de jogo]]
+
+##### 01/09 - [[E03 - Verbos e objetos]]
 
 ##### 17/08 - [[E02 Perfis de empresas]]
 
