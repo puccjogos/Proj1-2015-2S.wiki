@@ -38,7 +38,7 @@ Para dar forma ao espaço de possibilidades de um jogo, temos que explorar as di
 
 ## Referências
 
-- MICHALKO, M. Thinkertoys: A Handbook of Creative-Thinking Techniques. 2 edition ed. Berkeley, Calif: Ten Speed Press, 2006. [Capítulo online, senha Ilinx](https://dl.dropboxusercontent.com/u/18325132/Leituras/MICHALKO%2C%20M%20-%202006%20-%20Thinkertoys_Senha_Ilinx.pdf).
+- MICHALKO, M. Thinkertoys: A Handbook of Creative-Thinking Techniques. 2 edition ed. Berkeley, Calif: Ten Speed Press, 2006. [Capítulo online, senha `Ilinx`](https://dl.dropboxusercontent.com/u/18325132/Leituras/MICHALKO%2C%20M%20-%202006%20-%20Thinkertoys_Senha_Ilinx.pdf).
 - FULLERTON, T. Game design workshop: a playcentric approach to creating innovative games. 2nd ed. ed. Amsterdam ;;Boston: Elsevier Morgan Kaufmann, 2008. 
 - KULTIMA, A.; ALHA, K. Questions and Answers (On Game Innovation). 2011. Disponível [aqui](https://dl.dropboxusercontent.com/u/18325132/Leituras/KULTIMA%2C%20A%20-%202011%20-%20questions_and_answers.pdf)
 - KULTIMA, A.; PAAVILAINEN, J. Creativity techniques in game designProceedings of the 2007 conference on future play. Anais...ACM, 2007. Disponível em: <http://dl.acm.org/citation.cfm?id=1328251>. Acesso em: 8 set. 2015
