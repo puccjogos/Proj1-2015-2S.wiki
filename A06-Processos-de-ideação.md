@@ -35,3 +35,11 @@ Para dar forma ao espaço de possibilidades de um jogo, temos que explorar as di
 **Procurar aquilo que é único.** Outra forma de descobrir novas direções de design é fazer o exercício de imaginar que algum aspecto do seu jogo, que antes não foi muito elaborado, passaria a ser o diferencial único do seu jogo. Por exemplo: se o estilo dos efeitos sonoros (ainda indefinidos) fosse o aspecto mais único de sua idéia, como ele seria? Esse processo pode ajudar  descobrir novas direções antes ignoradas.
 
 **Mapeamento do campo.** Muitas vezes, nossas idéias estão em diálogo com outros jogos e gêneros pré-existentes. Uma forma de descobrir novas direções de design é recortar e colar partes de jogos já existentes e ver o impacto que essas diferentes características teriam em sua própria idéia. Outra forma relacionada a esse mapeamento é tentar analisar outros jogos e entender as ramificações das decisões de design em seus principais sistemas.
+
+## Referências
+
+- MICHALKO, M. Thinkertoys: A Handbook of Creative-Thinking Techniques. 2 edition ed. Berkeley, Calif: Ten Speed Press, 2006. [Capítulo online, senha Ilinx](https://dl.dropboxusercontent.com/u/18325132/Leituras/MICHALKO%2C%20M%20-%202006%20-%20Thinkertoys_Senha_Ilinx.pdf).
+- FULLERTON, T. Game design workshop: a playcentric approach to creating innovative games. 2nd ed. ed. Amsterdam ;;Boston: Elsevier Morgan Kaufmann, 2008. 
+- KULTIMA, A.; ALHA, K. Questions and Answers (On Game Innovation). 2011. Disponível [aqui](https://dl.dropboxusercontent.com/u/18325132/Leituras/KULTIMA%2C%20A%20-%202011%20-%20questions_and_answers.pdf)
+- KULTIMA, A.; PAAVILAINEN, J. Creativity techniques in game designProceedings of the 2007 conference on future play. Anais...ACM, 2007. Disponível em: <http://dl.acm.org/citation.cfm?id=1328251>. Acesso em: 8 set. 2015
+
