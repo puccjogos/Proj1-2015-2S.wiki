@@ -1,5 +1,5 @@
 Aula do dia 02/09/2015.
-
+ 
 ---
 
 ### Discussão sobre atividade para casa
