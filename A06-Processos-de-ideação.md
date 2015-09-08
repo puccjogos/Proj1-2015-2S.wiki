@@ -2,7 +2,15 @@ Aula do dia 09/09/2015.
 
 ## Primeiros passos
 
+Vamos discutir alguns tipos de técnicas para **brainstorming**, ou seja, a criação de um grande número de idéias para posterior avaliação e refinamento. Algumas das técnicas estão listadas abaixo:
 
+1. Brainstorming clássico
+2. Brainstorming em silêncio
+3. Mural de idéias
+4. Storyboarding
+5. Mural de imagens
+5. Dividir o problema
+6. Combinações e permutas
 
 ## Design exploratório
 
