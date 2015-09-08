@@ -12,6 +12,14 @@ Vamos discutir alguns tipos de técnicas para **brainstorming**, ou seja, a cria
 5. Dividir o problema
 6. Combinações e permutas
 
+Para mais detalhes de cada t[ecnica, ver o livro de Michael Michalko nas referências.
+
+#### Dicas
+
+- Quantidade mais que qualidade.
+- Manter alguém responsável por moderar e outro alguém para registrar as ideias.
+- Não pressionar os outros.
+
 ## Design exploratório
 
 Ok, então temos uma (ou mais) idéias na mão. E agora? Nesta etapa de desenvolvimento buscamos formas de desenvolver nossas idéias, torná-las mais maduras e interessantes. Vamos discutir algumas formas de pensar / conduzir esse processo.
@@ -41,5 +49,4 @@ Para dar forma ao espaço de possibilidades de um jogo, temos que explorar as di
 - MICHALKO, M. Thinkertoys: A Handbook of Creative-Thinking Techniques. 2 edition ed. Berkeley, Calif: Ten Speed Press, 2006. [Capítulo online, senha `Ilinx`](https://dl.dropboxusercontent.com/u/18325132/Leituras/MICHALKO%2C%20M%20-%202006%20-%20Thinkertoys_Senha_Ilinx.pdf).
 - FULLERTON, T. Game design workshop: a playcentric approach to creating innovative games. 2nd ed. ed. Amsterdam ;;Boston: Elsevier Morgan Kaufmann, 2008. 
 - KULTIMA, A.; ALHA, K. Questions and Answers (On Game Innovation). 2011. Disponível [aqui](https://dl.dropboxusercontent.com/u/18325132/Leituras/KULTIMA%2C%20A%20-%202011%20-%20questions_and_answers.pdf)
-- KULTIMA, A.; PAAVILAINEN, J. Creativity techniques in game designProceedings of the 2007 conference on future play. Anais...ACM, 2007. Disponível em: <http://dl.acm.org/citation.cfm?id=1328251>. Acesso em: 8 set. 2015
-
+- KULTIMA, A. et al. Designing game idea generation gamesProceedings of the 2008 Conference on Future Play: Research, Play, Share. Anais...ACM, 2008. Disponível [aqui](https://dl.dropboxusercontent.com/u/18325132/Leituras/KULTIMA%2C%20A%20et%20al%20-%202008%20-%20Designing%20Game%20Idea%20Generation.pdf). Acesso em: 8 set. 2015
