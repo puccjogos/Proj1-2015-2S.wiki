@@ -16,7 +16,9 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Exercícios
 
-### 08/09 - [[E04 - Idéia de jogo]]
+### 30/09 - [[E05 - Leitura de capítulo]]
+
+##### 08/09 - [[E04 - Idéia de jogo]]
 
 ##### 01/09 - [[E03 - Verbos e objetos]]
 
