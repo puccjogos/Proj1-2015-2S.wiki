@@ -2,26 +2,18 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Aulas
 
-### 09/09 - [[A06 Processos de ideação]]
-
+### 30/09 - [[A07 Documentação e GDDs]]
+##### 09/09 - [[A06 Processos de ideação]]
 ##### 02/09 - [[A05 Oficina de game design: regras]]
-
 ##### 26/08 - [[A04 Introdução a game design]]
-
 ##### 19/08 - [[A03 Equipes e etapas de desenvolvimento]]
-
 ##### 12/08 - [[A02 Panorama da indústria]]
-
 ##### 05/08 - [[A01 Introdução]]
 
 ## Exercícios
 
 ### 30/09 - [[E05 - Leitura de capítulo]]
-
 ##### 08/09 - [[E04 - Idéia de jogo]]
-
 ##### 01/09 - [[E03 - Verbos e objetos]]
-
 ##### 17/08 - [[E02 Perfis de empresas]]
-
 ##### 10/08 - [[E01 Jogos que me marcaram]]
