@@ -2,7 +2,7 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Aulas
 
-### 07/10 - A08 Oficina de projeto
+### 07/10 e 14/10 - Oficina de projeto
 ##### 30/09 - [[A07 Documentação e GDDs]]
 ##### 09/09 - [[A06 Processos de ideação]]
 ##### 02/09 - [[A05 Oficina de game design: regras]]
@@ -13,7 +13,8 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Exercícios
 
-### 30/09 - [[E05 - Leitura de capítulo]]
+### 19/10 - [E06 Acompanhamento e documentação](http://goo.gl/forms/zmSY2HDF34)
+##### 30/09 - [[E05 - Leitura de capítulo]]
 ##### 08/09 - [[E04 - Idéia de jogo]]
 ##### 01/09 - [[E03 - Verbos e objetos]]
 ##### 17/08 - [[E02 Perfis de empresas]]
