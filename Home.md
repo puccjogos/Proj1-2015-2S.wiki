@@ -13,7 +13,7 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Exercícios
 
-### 28/10 - [[E07 Manual de instruções]]
+### 28/10 - [[E07 Manual de instruções provisório]]
 ##### 19/10 - [E06 Acompanhamento e documentação](http://goo.gl/forms/zmSY2HDF34)
 ##### 30/09 - [[E05 - Leitura de capítulo]]
 ##### 08/09 - [[E04 - Idéia de jogo]]
