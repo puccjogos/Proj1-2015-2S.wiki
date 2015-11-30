@@ -1,0 +1,32 @@
+### Portfólio do grupo
+
+A **entrega final de portfólio** será feita através de um email (por grupo) contendo o nome dos integrantes do grupo e o link para **1 arquivo .zip** com os seguintes materiais:
+
+- infos.txt - arquivo texto com o RA e nome dos integrantes
+- GDD - Arquivo pdf ou doc
+- Post-mortem - Arquivo pdf ou doc (veja detalhes abaixo)
+- *Materiais* - Pasta com rascunhos, imagens de pesquisa, documentos temporários e versões protótipo criadas ao longo da disciplina.
+- *Versão Final* - Pasta com todos os arquivos necessários para jogar o jogo: manuais, gráficos das cartas e outros elementos, diagramas de montagem.
+
+Além desse zip de cada grupo, cada aluno vai me enviar, por email, **uma resenha de aprendizado individual** (veja detalhes abaixo). Esta pode ser entregue até o **dia 04/12**.
+
+### Sobre post-mortem
+
+Um post-mortem, no desenvolvimento de jogos, é um tipo resumido e focado de relatório no qual desenvolvedores refletem coletivamente sobre o que deu certo e errado em um projeto e o que se pode aprender com ele para próximos desafios.
+
+#### Formato típico
+
+O texto não pode ser uma lista de itens simples. É um texto corrido, de até uma página em nosso caso.
+
+- O que deu certo? (pelo menos dois aspectos)
+- O que deu errado? (pelo menos dois aspectos)
+- Aprendizados (pelo menos dois pontos)
+
+### Sobre a resenha de aprendizado
+
+É um texto curto, individual, com 1 página de duração. A resenha crítica de aprendizado deve articular conceitos e métodos discutidos nas aulas e a sua experiências prática com o conteúdo em questão. Exemplos de assuntos a serem discutidos:
+
+- O que mais lhe interessou?
+- Que ferramentas práticas e conceitos teóricos lhe pareceram mais relevantes? Quais menos?
+- Que aspectos dos conteúdos trabalhados se encaixou melhor ou pior em sua forma de trabalho?
+- O que faria diferente se fosse fazer a disciplina novamente?
