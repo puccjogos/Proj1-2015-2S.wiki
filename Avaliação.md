@@ -21,15 +21,11 @@ Além desse zip de cada grupo, cada aluno vai me enviar, por email, **uma resenh
 
 ### Sobre post-mortem
 
-Um post-mortem, no desenvolvimento de jogos, é um tipo resumido e focado de relatório no qual desenvolvedores refletem coletivamente sobre o que deu certo e errado em um projeto e o que se pode aprender com ele para próximos desafios.
-
-#### Formato típico
-
-O texto não pode ser uma lista de itens simples. É um texto corrido, de até uma página em nosso caso.
+Um post-mortem, no desenvolvimento de jogos, é um tipo resumido e focado de relatório no qual desenvolvedores refletem coletivamente sobre o que deu certo e errado em um projeto e o que se pode aprender com ele para próximos desafios. O texto não pode ser uma lista de itens simples. É um texto corrido, de até uma página em nosso caso. Deve responder:
 
 - O que deu certo? (pelo menos dois aspectos)
 - O que deu errado? (pelo menos dois aspectos)
-- Aprendizados (pelo menos dois pontos)
+- Aprendizados para projetos futuros (pelo menos dois pontos)
 
 ### Sobre a resenha de aprendizado
 
