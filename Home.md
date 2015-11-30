@@ -1,5 +1,7 @@
 Aqui você encontra os conteúdos teóricos e referências da disciplina de *Projeto Integrado 1*.
 
+## [[Avaliação]]
+
 ## Aulas
 
 ### 07/10 e 14/10 - Oficina de projeto
