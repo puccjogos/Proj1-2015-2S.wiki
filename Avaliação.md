@@ -7,7 +7,7 @@ Portfólio de grupo * 6 +
 Resenha de aprendizado * 1
 ```
 
-### Portfólio do grupo
+### Portfólio do grupo (02 a 04/12)
 
 A **entrega final de portfólio** será feita através de um email (por grupo) contendo o nome dos integrantes do grupo e o link para **1 arquivo .zip** com os seguintes materiais:
 
@@ -17,9 +17,11 @@ A **entrega final de portfólio** será feita através de um email (por grupo) c
 - *Materiais* - Pasta com rascunhos, imagens de pesquisa, documentos temporários e versões protótipo criadas ao longo da disciplina. Feedback do playtest entra aqui também.
 - *Versão Final* - Pasta com todos os arquivos necessários para jogar o jogo: manuais, gráficos das cartas e outros elementos, diagramas de montagem, créditos de imagens.
 
-Além desse zip de cada grupo, cada aluno vai me enviar, por email, **uma resenha de aprendizado individual** (veja detalhes abaixo). Esta pode ser entregue até o **dia 04/12**.
+### Resenha de aprendizado (até 04/12)
 
-### Sobre post-mortem
+Além desse zip de cada grupo, cada aluno vai me enviar, por email, **uma resenha de aprendizado individual** (veja detalhes abaixo).
+
+### Sobre post-mortems
 
 Um post-mortem, no desenvolvimento de jogos, é um tipo resumido e focado de relatório no qual desenvolvedores refletem coletivamente sobre o que deu certo e errado em um projeto e o que se pode aprender com ele para próximos desafios. O texto não pode ser uma lista de itens simples. É um texto corrido, de até uma página em nosso caso. Deve responder:
 
