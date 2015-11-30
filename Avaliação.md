@@ -29,6 +29,8 @@ Um post-mortem, no desenvolvimento de jogos, é um tipo resumido e focado de rel
 - O que deu errado? (pelo menos dois aspectos)
 - Aprendizados para projetos futuros (pelo menos dois pontos)
 
+---
+
 ### Sobre a resenha de aprendizado
 
 É um texto curto, individual, com 1 página de duração. A resenha crítica de aprendizado deve articular conceitos e métodos discutidos nas aulas e a sua experiências prática com o conteúdo em questão. Exemplos de assuntos a serem discutidos:
