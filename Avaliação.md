@@ -14,7 +14,7 @@ A **entrega final de portfólio** será feita através de um email (por grupo) c
 - infos.txt - arquivo texto com o RA e nome dos integrantes e links relevantes (trello)
 - GDD - Arquivo pdf ou doc
 - Post-mortem - Arquivo pdf ou doc (veja detalhes abaixo)
-- *Materiais* - Pasta com rascunhos, imagens de pesquisa, documentos temporários e versões protótipo criadas ao longo da disciplina.
+- *Materiais* - Pasta com rascunhos, imagens de pesquisa, documentos temporários e versões protótipo criadas ao longo da disciplina. Feedback do playtest entra aqui também.
 - *Versão Final* - Pasta com todos os arquivos necessários para jogar o jogo: manuais, gráficos das cartas e outros elementos, diagramas de montagem, créditos de imagens.
 
 Além desse zip de cada grupo, cada aluno vai me enviar, por email, **uma resenha de aprendizado individual** (veja detalhes abaixo). Esta pode ser entregue até o **dia 04/12**.
