@@ -1,12 +1,21 @@
+A nota da disciplina será construída através da seguinte fórmula:
+
+```
+Nota final = 
+Soma dos exercício ao longo da disciplina (E01, E02, E03, E04, E06, E07) * 3 + 
+Portfólio de grupo * 6 + 
+Resenha de aprendizado * 1
+```
+
 ### Portfólio do grupo
 
 A **entrega final de portfólio** será feita através de um email (por grupo) contendo o nome dos integrantes do grupo e o link para **1 arquivo .zip** com os seguintes materiais:
 
-- infos.txt - arquivo texto com o RA e nome dos integrantes
+- infos.txt - arquivo texto com o RA e nome dos integrantes e links relevantes (trello)
 - GDD - Arquivo pdf ou doc
 - Post-mortem - Arquivo pdf ou doc (veja detalhes abaixo)
 - *Materiais* - Pasta com rascunhos, imagens de pesquisa, documentos temporários e versões protótipo criadas ao longo da disciplina.
-- *Versão Final* - Pasta com todos os arquivos necessários para jogar o jogo: manuais, gráficos das cartas e outros elementos, diagramas de montagem.
+- *Versão Final* - Pasta com todos os arquivos necessários para jogar o jogo: manuais, gráficos das cartas e outros elementos, diagramas de montagem, créditos de imagens.
 
 Além desse zip de cada grupo, cada aluno vai me enviar, por email, **uma resenha de aprendizado individual** (veja detalhes abaixo). Esta pode ser entregue até o **dia 04/12**.
 
