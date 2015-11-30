@@ -21,6 +21,7 @@ A **entrega final de portfólio** será feita através de um email (por grupo) c
 
 Além desse zip de cada grupo, cada aluno vai me enviar, por email, **uma resenha de aprendizado individual** (veja detalhes abaixo).
 
+---
 ### Sobre post-mortems
 
 Um post-mortem, no desenvolvimento de jogos, é um tipo resumido e focado de relatório no qual desenvolvedores refletem coletivamente sobre o que deu certo e errado em um projeto e o que se pode aprender com ele para próximos desafios. O texto não pode ser uma lista de itens simples. É um texto corrido, de até uma página em nosso caso. Deve responder:
@@ -28,8 +29,6 @@ Um post-mortem, no desenvolvimento de jogos, é um tipo resumido e focado de rel
 - O que deu certo? (pelo menos dois aspectos)
 - O que deu errado? (pelo menos dois aspectos)
 - Aprendizados para projetos futuros (pelo menos dois pontos)
-
----
 
 ### Sobre a resenha de aprendizado
 
